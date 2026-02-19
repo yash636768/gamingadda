@@ -18,6 +18,8 @@ import Compare from './pages/Compare';
 import FPSEstimator from './pages/FPSEstimator';
 import ProductDetail from './pages/ProductDetail';
 
+import products from './data/products.json';
+
 const pageVariants = {
   initial: { opacity: 0, y: 12 },
   animate: { opacity: 1, y: 0, transition: { duration: 0.35, ease: 'easeOut' } },
@@ -35,52 +37,63 @@ const PageWrapper = ({ children }) => (
   </motion.div>
 );
 
-const Home = () => (
-  <div>
-    <Hero />
-    {/* Featured Products Section */}
-    <section className="py-20 max-w-7xl mx-auto px-4">
-      <div className="flex items-center justify-between mb-12">
-        <div>
-          <h2 className="text-3xl font-black tracking-tighter uppercase italic">Featured Hardware</h2>
-          <div className="h-1 w-20 bg-gaming-accent mt-2" />
+const Home = () => {
+  const featured = products.slice(0, 3);
+
+  return (
+    <div>
+      <Hero />
+      {/* Featured Products Section */}
+      <section className="py-20 max-w-7xl mx-auto px-4">
+        <div className="flex items-center justify-between mb-12">
+          <div>
+            <h2 className="text-3xl font-black tracking-tighter uppercase italic">Featured Hardware</h2>
+            <div className="h-1 w-20 bg-gaming-accent mt-2" />
+          </div>
+          <a href="/shop" className="text-xs font-black uppercase tracking-widest text-gray-500 hover:text-gaming-accent transition-all">View All Products</a>
         </div>
-        <a href="/shop" className="text-xs font-black uppercase tracking-widest text-gray-500 hover:text-gaming-accent transition-all">View All Products</a>
-      </div>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-        {[
-          { title: 'ULTIMATE GAMING RIG', desc: 'Dominate every battlefield with raw power.' },
-          { title: 'STREAMING POWERHOUSE', desc: 'Broadcast in 4K with zero frame drops.' },
-          { title: 'ESPORTS MACHINE', desc: 'Competitive-grade speed and precision.' },
-        ].map((item, i) => (
-          <motion.div
-            key={i}
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: i * 0.12 }}
-            className="glass rounded-3xl p-8 border border-white/5 hover:border-gaming-accent/30 transition-all group cursor-pointer"
-          >
-            <div className="aspect-video bg-gaming-dark rounded-xl mb-6 overflow-hidden relative">
-              <div className="w-full h-full bg-gradient-to-br from-gaming-accent/10 to-gaming-purple/10 group-hover:scale-105 transition-transform duration-500" />
-              <div className="absolute inset-0 flex items-center justify-center opacity-30 group-hover:opacity-60 transition-opacity">
-                <div className="w-16 h-16 rounded-full border-2 border-gaming-accent/50 flex items-center justify-center">
-                  <div className="w-8 h-8 rounded-full bg-gaming-accent/20" />
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          {featured.map((item, i) => (
+            <motion.div
+              key={item.id}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: i * 0.12 }}
+              className="glass rounded-3xl p-8 border border-white/5 hover:border-gaming-accent/30 transition-all group cursor-pointer"
+            >
+              <div className="aspect-video bg-gaming-dark rounded-xl mb-6 overflow-hidden relative">
+                <img
+                  src={item.image}
+                  alt={item.name}
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-gaming-dark/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                  <span className="text-gaming-accent font-black text-xs uppercase tracking-widest">View Specs</span>
                 </div>
               </div>
-            </div>
-            <h3 className="text-xl font-bold mb-2">{item.title}</h3>
-            <p className="text-sm text-gray-500 mb-6">{item.desc}</p>
-            <button className="text-gaming-accent font-black text-xs uppercase tracking-widest hover:tracking-[0.3em] transition-all">Explore Now</button>
-          </motion.div>
-        ))}
-      </div>
-    </section>
+              <div className="flex justify-between items-start mb-2">
+                <span className="text-[10px] font-bold text-gaming-accent uppercase tracking-widest">{item.category}</span>
+                <span className="font-black text-lg">${item.price}</span>
+              </div>
+              <h3 className="text-xl font-bold mb-2 uppercase line-clamp-1">{item.name}</h3>
+              <p className="text-sm text-gray-500 mb-6 line-clamp-2">{item.description}</p>
+              <a
+                href={`/product/${item.id}`}
+                className="text-gaming-accent font-black text-xs uppercase tracking-widest hover:tracking-[0.3em] transition-all block"
+              >
+                Explore Now
+              </a>
+            </motion.div>
+          ))}
+        </div>
+      </section>
 
-    {/* Recently Viewed */}
-    <RecentlyViewed />
-  </div>
-);
+      {/* Recently Viewed */}
+      <RecentlyViewed />
+    </div>
+  );
+};
 
 const AnimatedRoutes = () => {
   const location = useLocation();
