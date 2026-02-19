@@ -71,7 +71,7 @@ const Hero = () => {
                 >
                     <div className="relative z-10">
                         <img
-                            src="https://images.unsplash.com/photo-1587202372470-61015159fc50?auto=format&fit=crop&q=80&w=1000"
+                            src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80&w=1200"
                             alt="Ultimate Gaming PC"
                             className="rounded-2xl shadow-2xl border border-white/10"
                         />
