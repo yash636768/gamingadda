@@ -1,0 +1,132 @@
+[
+    {
+        "id": "pc-1",
+        "name": "Apex Sentinel X",
+        "category": "Gaming PCs",
+        "brand": "CyberPower",
+        "price": 2499,
+        "rating": 4.8,
+        "image": "https://images.unsplash.com/photo-1587831990711-23ca6441447b?auto=format&fit=crop&q=80&w=800",
+        "specs": {
+            "cpu": "Intel Core i9-13900K",
+            "gpu": "NVIDIA RTX 4090",
+            "ram": "32GB DDR5",
+            "storage": "2TB NVMe Gen4",
+            "psu": "1000W 80+ Gold"
+        },
+        "description": "The ultimate gaming machine for professionals and enthusiasts.",
+        "featured": true
+    },
+    {
+        "id": "gpu-1",
+        "name": "NVIDIA GeForce RTX 4080 Super",
+        "category": "Components",
+        "subCategory": "gpu",
+        "brand": "NVIDIA",
+        "price": 999,
+        "rating": 4.9,
+        "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&q=80&w=800",
+        "specs": {
+            "vram": "16GB GDDR6X",
+            "power": 320,
+            "interface": "PCIe 4.0"
+        },
+        "description": "Legendary performance for 4K gaming."
+    },
+    {
+        "id": "cpu-1",
+        "name": "AMD Ryzen 7 7800X3D",
+        "category": "Components",
+        "subCategory": "cpu",
+        "brand": "AMD",
+        "price": 449,
+        "rating": 5.0,
+        "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&q=80&w=800",
+        "specs": {
+            "socket": "AM5",
+            "cores": 8,
+            "threads": 16,
+            "power": 120
+        },
+        "description": "The world's fastest gaming processor."
+    },
+    {
+        "id": "cpu-2",
+        "name": "Intel Core i9-14900K",
+        "category": "Components",
+        "subCategory": "cpu",
+        "brand": "Intel",
+        "price": 589,
+        "rating": 4.9,
+        "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&q=80&w=800",
+        "specs": {
+            "socket": "LGA1700",
+            "cores": 24,
+            "threads": 32,
+            "power": 253
+        },
+        "description": "Unprecedented speed for creators and gamers."
+    },
+    {
+        "id": "mobo-1",
+        "name": "ASUS ROG Strix X670E-E",
+        "category": "Components",
+        "subCategory": "motherboard",
+        "brand": "ASUS",
+        "price": 499,
+        "rating": 4.8,
+        "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+        "specs": {
+            "socket": "AM5",
+            "chipset": "X670E",
+            "size": "ATX"
+        },
+        "description": "Premium AM5 motherboard for Ryzen 7000 series."
+    },
+    {
+        "id": "mobo-2",
+        "name": "MSI MPG Z790 Carbon WiFi",
+        "category": "Components",
+        "subCategory": "motherboard",
+        "brand": "MSI",
+        "price": 399,
+        "rating": 4.7,
+        "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+        "specs": {
+            "socket": "LGA1700",
+            "chipset": "Z790",
+            "size": "ATX"
+        },
+        "description": "High-performance Z790 motherboard for Intel 13th/14th Gen."
+    },
+    {
+        "id": "psu-1",
+        "name": "Corsair RM850x",
+        "category": "Components",
+        "subCategory": "psu",
+        "brand": "Corsair",
+        "price": 149,
+        "rating": 4.9,
+        "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&q=80&w=800",
+        "specs": {
+            "wattage": 850,
+            "efficiency": "80+ Gold"
+        },
+        "description": "Reliable and quiet 850W power supply."
+    },
+    {
+        "id": "psu-2",
+        "name": "EVGA SuperNOVA 650 GT",
+        "category": "Components",
+        "subCategory": "psu",
+        "brand": "EVGA",
+        "price": 89,
+        "rating": 4.6,
+        "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&q=80&w=800",
+        "specs": {
+            "wattage": 650,
+            "efficiency": "80+ Gold"
+        },
+        "description": "Compact and efficient 650W PSU."
+    }
+]
