@@ -6,7 +6,7 @@
         "brand": "CyberPower",
         "price": 2499,
         "rating": 4.8,
-        "image": "https://images.unsplash.com/photo-1587831990711-23ca6441447b?auto=format&fit=crop&q=80&w=800",
+        "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&q=80&w=800",
         "specs": {
             "cpu": "Intel Core i9-13900K",
             "gpu": "NVIDIA RTX 4090",
@@ -41,7 +41,7 @@
         "brand": "AMD",
         "price": 449,
         "rating": 5.0,
-        "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&q=80&w=800",
+        "image": "https://images.unsplash.com/photo-1591405351990-4726e331f141?auto=format&fit=crop&q=80&w=800",
         "specs": {
             "socket": "AM5",
             "cores": 8,
@@ -58,7 +58,7 @@
         "brand": "Intel",
         "price": 589,
         "rating": 4.9,
-        "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&q=80&w=800",
+        "image": "https://images.unsplash.com/photo-1555617766-c94804975da3?auto=format&fit=crop&q=80&w=800",
         "specs": {
             "socket": "LGA1700",
             "cores": 24,
@@ -75,7 +75,7 @@
         "brand": "ASUS",
         "price": 499,
         "rating": 4.8,
-        "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
+        "image": "https://images.unsplash.com/photo-1562976540-1502c2145186?auto=format&fit=crop&q=80&w=800",
         "specs": {
             "socket": "AM5",
             "chipset": "X670E",
@@ -107,7 +107,7 @@
         "brand": "Corsair",
         "price": 149,
         "rating": 4.9,
-        "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&q=80&w=800",
+        "image": "https://images.unsplash.com/photo-1620783770629-122b7f187703?auto=format&fit=crop&q=80&w=800",
         "specs": {
             "wattage": 850,
             "efficiency": "80+ Gold"
@@ -122,7 +122,7 @@
         "brand": "EVGA",
         "price": 89,
         "rating": 4.6,
-        "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&q=80&w=800",
+        "image": "https://images.unsplash.com/photo-1587202372433-28688439167b?auto=format&fit=crop&q=80&w=800",
         "specs": {
             "wattage": 650,
             "efficiency": "80+ Gold"
